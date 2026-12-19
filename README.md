@@ -7,6 +7,7 @@
 Trabajo en un proyecto del sector asegurador desarrollando con Python y Java (Spring Boot) sobre una arquitectura de microservicios en AWS,
 con procesos batch orquestados con Airflow y Jenkins. Me importa que el software sea mantenible: tipado estricto, tests antes que código
 y decisiones documentadas.
+
 Fuera del trabajo estoy aprendiendo a trabajar con Claude siguiendo **Spec-Driven Development**: primero la especificación, después el código.
 Me interesan la estadística aplicada y los datos fiables, y procuro distinguir lo que un análisis describe de lo que no puede prometer.
 
