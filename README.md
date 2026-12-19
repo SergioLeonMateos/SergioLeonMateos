@@ -46,6 +46,8 @@ pero no afirma predecir ni mejorar la probabilidad de ganar. Es también mi banc
 
 ## Contacto
 
-- LinkedIn: [sergio-leon-mateos](https://www.linkedin.com/in/sergio-leon-mateos)
-- Correo: sergio.leon.mateos@gmail.com
-- Web: [sergioleonmateos.github.io](https://sergioleonmateos.github.io/)
+<a href="https://www.linkedin.com/in/sergio-leon-mateos" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg" alt="LinkedIn: sergio-leon-mateos" title="LinkedIn" width="40" height="40"/></a>
+&nbsp;
+<a href="mailto:sergio.leon.mateos@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" alt="Correo: sergio.leon.mateos@gmail.com" title="sergio.leon.mateos@gmail.com" width="40" height="40"/></a>
+&nbsp;
+<a href="https://sergioleonmateos.github.io/" target="_blank"><img src="https://cdn.simpleicons.org/githubpages/6E7681" alt="Web: sergioleonmateos.github.io" title="sergioleonmateos.github.io" width="40" height="40"/></a>
